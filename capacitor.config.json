@@ -1,0 +1,12 @@
+{
+  "appId": "pro.comparetwotexts.app",
+  "appName": "Compare Two Texts",
+  "webDir": "mobile-dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#ffffff"
+  }
+}

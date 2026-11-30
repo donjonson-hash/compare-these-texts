@@ -12,9 +12,11 @@
     "build": "python3 scripts/build.py",
     "pretest": "npm run build",
     "check:vendors": "python3 scripts/verify_vendor.py",
-    "check:compact": "node scripts/check_compact_browser.mjs"
+    "check:compact": "node scripts/check_compact_browser.mjs",
+    "build:android": "node scripts/build_android.mjs"
   },
   "devDependencies": {
+    "@capacitor/cli": "^8.6.3",
     "@napi-rs/canvas": "1.1.0",
     "acorn": "8.19.0",
     "esbuild": "0.28.2",
@@ -27,5 +29,11 @@
   "engines": {
     "node": "^24.15.0 || >=26.0.0"
   },
-  "license": "SEE LICENSE IN LICENSE"
+  "license": "SEE LICENSE IN LICENSE",
+  "dependencies": {
+    "@capacitor-community/admob": "^8.5.1",
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/core": "^8.6.3",
+    "@revenuecat/purchases-capacitor": "^15.0.0"
+  }
 }
